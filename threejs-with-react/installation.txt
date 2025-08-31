@@ -1,0 +1,1 @@
+threejs-with-react % npm i three @react-three/fiber @react-three/drei
